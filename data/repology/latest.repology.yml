@@ -65,6 +65,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: httplab
+  visiblename: httplab
+  version: 0.4.2
+  origversion: null
+  status: newest
+  summary: Interactive WebServer
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: httplab
   visiblename: httplab
